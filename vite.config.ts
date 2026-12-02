@@ -9,7 +9,9 @@ export default defineConfig({
     lib: {
       entry: resolve(__dirname, "src/index.ts"),
       name: "OpenApiTryItPlugin",
-      fileName: (format) => `openapi-try-it-plugin.${format === "es" ? "es.js" : "cjs.js"}`,
+      // Must be `.cjs`: the package is "type": "module", so Node parses any
+      // `.js` file, including `.cjs.js`, as ESM and require() fails.
+      fileName: (format) => `openapi-try-it-plugin.${format === "es" ? "es.js" : "cjs"}`,
       formats: ["es", "cjs"],
     },
     rollupOptions: {
