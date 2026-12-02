@@ -13,14 +13,14 @@
   "homepage": "https://github.com/apiuikit/openapi-try-it-plugin#readme",
   "type": "module",
   "sideEffects": false,
-  "main": "./dist/openapi-try-it-plugin.cjs.js",
+  "main": "./dist/openapi-try-it-plugin.cjs",
   "module": "./dist/openapi-try-it-plugin.es.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/openapi-try-it-plugin.es.js",
-      "require": "./dist/openapi-try-it-plugin.cjs.js"
+      "require": "./dist/openapi-try-it-plugin.cjs"
     }
   },
   "files": [
