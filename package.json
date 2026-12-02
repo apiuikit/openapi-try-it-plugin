@@ -66,6 +66,6 @@
     "vitest": "^4.1.10"
   },
   "dependencies": {
-    "@microlink/react-json-view": "^1.31.28"
+    "@microlink/react-json-view": "^1.31.40"
   }
 }

@@ -17,7 +17,17 @@ export default defineConfig({
       // must resolve to the same context instance the host app's own
       // `apiuikit` import provides. See apiuikit-website's plugins.md
       // "Publishing" section for why this matters.
-      external: ["apiuikit", "apiuikit/plugin", "react", "react-dom", "react/jsx-runtime"],
+      // react-json-view is a runtime dependency, so consumers install their
+      // own copy. Bundling it as well would pin them to whichever version was
+      // installed here at build time.
+      external: [
+        "apiuikit",
+        "apiuikit/plugin",
+        "react",
+        "react-dom",
+        "react/jsx-runtime",
+        "@microlink/react-json-view",
+      ],
     },
   },
 });
